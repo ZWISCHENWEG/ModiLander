@@ -59,7 +59,17 @@ export const SEOContent: React.FC = () => {
           <div className="space-y-6">
             <h2 className="text-2xl md:text-3xl font-bold text-white/90 tracking-tight">A Commitment to Quality Entertainment</h2>
             <p>
-              ModiLander is carefully developed by passionate independent developers (Prince & Smit) under ZwP. Our core focus was to deliver a high-quality user experience utilizing modern UI/UX design paradigms, such as deep glassmorphism aesthetics, subtle micro-animations, and striking visual contrasts.
+              ModiLander is carefully developed by passionate independent developers under{" "}
+              <a
+                href="https://www.zwpstudios.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white/90 font-medium underline decoration-white/25 underline-offset-4 hover:text-white hover:decoration-white/70 transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/40 rounded-[2px]"
+              >
+                ZwP
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+              . Our core focus was to deliver a high-quality user experience utilizing modern UI/UX design paradigms, such as deep glassmorphism aesthetics, subtle micro-animations, and striking visual contrasts.
             </p>
             <p>
               This project is a completely free-to-play, satirical entertainment product. It is specifically designed to provide quick, satisfying gaming sessions that are easy to pick up but difficult to master. By providing this game free of charge, we hope to build a fun community of players who appreciate retro mechanics modernized for the web era.

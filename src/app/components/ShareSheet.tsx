@@ -13,7 +13,7 @@ interface ShareSheetProps {
 export const ShareSheet: React.FC<ShareSheetProps> = ({ isOpen, onClose, score, screenshotUrl }) => {
   if (!isOpen) return null;
 
-  const shareText = `I scored ${score || 0} points in MODI_LANDER! 🏆 Can you beat me? Play here: https://modilander.vercel.app/ — Built by PRINCE & SMIT`;
+  const shareText = `I scored ${score || 0} points in MODI_LANDER! 🏆 Can you beat me? Play here: https://modilander.vercel.app/ — Built by ZwP`;
   const encodedText = encodeURIComponent(shareText);
 
   const shareLinks = {
@@ -47,7 +47,18 @@ export const ShareSheet: React.FC<ShareSheetProps> = ({ isOpen, onClose, score, 
           </h2>
           <div className="flex flex-col items-end gap-0.5">
             <span className="text-[8px] tracking-[3px] text-white/30 font-bold uppercase">MODI_LANDER</span>
-            <span className="text-[7px] tracking-[2px] text-white/20">by PRINCE &amp; SMIT</span>
+            <span className="text-[7px] tracking-[2px] text-white/30">
+              by{" "}
+              <a
+                href="https://www.zwpstudios.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white/50 hover:text-white transition-colors underline decoration-white/20 hover:decoration-white/70 underline-offset-2 focus-visible:text-white focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/40 rounded-[1px]"
+              >
+                ZwP
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </span>
           </div>
           <button
             onClick={onClose}

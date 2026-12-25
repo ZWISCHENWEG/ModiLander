@@ -95,7 +95,7 @@ export const WinLossPage: React.FC = () => {
       const url = URL.createObjectURL(blob);
       setScreenshotUrl(url);
       const file = new File([blob], "modilander_score.png", { type: "image/png" });
-      const shareText = `I scored ${score} in MODI_LANDER! 🏆 Can you beat me?\nPlay: https://modilander.vercel.app/ — Built by PRINCE & SMIT`;
+      const shareText = `I scored ${score} in MODI_LANDER! 🏆 Can you beat me?\nPlay: https://modilander.vercel.app/ — Built by ZwP`;
       if (navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) {
         try { await navigator.share({ files: [file], title: "MODI_LANDER Score", text: shareText }); setIsSharing(false); return; }
         catch (err) { if ((err as Error).name === "AbortError") { setIsSharing(false); return; } }
@@ -359,7 +359,7 @@ export const WinLossPage: React.FC = () => {
     ctx.font = "700 11px Arial, sans-serif";
     ctx.fillStyle = "rgba(255,255,255,0.18)";
     ctx.letterSpacing = "4px";
-    ctx.fillText("MODI_LANDER · BY PRINCE & SMIT", W / 2, stripY + 100);
+    ctx.fillText("MODI_LANDER · BY ZwP", W / 2, stripY + 100);
     ctx.restore();
 
     return new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/png", 0.95));
@@ -614,7 +614,17 @@ export const WinLossPage: React.FC = () => {
 
           {/* Credits */}
           <p className="text-center text-[8px] tracking-[3px] uppercase" style={{ color: "rgba(255,255,255,0.15)" }}>
-            MODI_LANDER · PRINCE &amp; SMIT · For entertainment only
+            MODI_LANDER ·{" "}
+            <a
+              href="https://www.zwpstudios.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="normal-case text-white/35 hover:text-white/80 transition-colors underline decoration-white/15 hover:decoration-white/50 underline-offset-2 focus-visible:text-white focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/40 rounded-[1px]"
+            >
+              ZwP
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>{" "}
+            · For entertainment only
           </p>
 
           {/* ── Review Form ── */}
@@ -651,7 +661,7 @@ export const WinLossPage: React.FC = () => {
           </div>
         </div>
         <div style={{ textAlign: "center", marginTop: "16px", fontSize: "8px", color: `${accentColor}80`, letterSpacing: "2px", fontWeight: 700 }}>
-          MODI_LANDER · PRINCE &amp; SMIT
+          MODI_LANDER · ZwP
         </div>
       </div>
 
