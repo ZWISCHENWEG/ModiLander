@@ -360,7 +360,18 @@ export const StartPage: React.FC = () => {
           </div>
           <div className="flex flex-col leading-tight">
             <span className="text-xs font-black tracking-[4px] text-white/90 uppercase">Modi_Lander</span>
-            <span className="text-[8px] tracking-[2px] font-medium" style={{ color: "rgba(255,255,255,0.4)" }}>by Prince &amp; Smit</span>
+            <span className="text-[8px] tracking-[2px] font-medium" style={{ color: "rgba(255,255,255,0.4)" }}>
+              by{" "}
+              <a
+                href="https://www.zwpstudios.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-white/60 transition-colors duration-200 hover:text-white underline decoration-white/20 hover:decoration-white/70 underline-offset-2 focus-visible:text-white focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/40 rounded-[1px]"
+              >
+                ZwP
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </span>
           </div>
         </div>
         <div className="flex gap-2">

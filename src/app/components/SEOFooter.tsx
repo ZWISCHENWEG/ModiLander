@@ -80,11 +80,28 @@ export const SEOFooter: React.FC = () => {
             </p>
           </div>
           
-          <div className="text-xs text-white/40 flex flex-col md:flex-row items-center gap-2 md:gap-4 font-medium">
+          <div className="text-xs text-white/50 flex flex-col sm:flex-row sm:flex-wrap justify-center items-center gap-1.5 sm:gap-x-3 sm:gap-y-1 font-medium">
             <span>&copy; {new Date().getFullYear()} ModiLander Arcade Game. All rights reserved.</span>
-            <span className="hidden md:inline text-white/20">•</span>
-            <span>
-              Engineered by <span className="text-white/60">Prince & Smit</span> | <a href="https://www.instagram.com/z___w___p/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors underline decoration-white/20 underline-offset-4">ZwP</a>
+            <span aria-hidden="true" className="hidden sm:inline text-white/20">&bull;</span>
+            <span className="tracking-[0.02em]">
+              A Digital Experience by{" "}
+              <a
+                href="https://www.zwpstudios.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative inline-block font-semibold text-white/70 transition-colors duration-300 ease-out hover:text-white focus-visible:text-white focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white/40 focus-visible:ring-offset-2 focus-visible:ring-offset-[#04040f] rounded-[2px]"
+              >
+                ZwP
+                <span className="sr-only"> (opens in a new tab)</span>
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-x-0 -bottom-px h-px bg-white/25 transition-opacity duration-300 ease-out group-hover:opacity-0 group-focus-visible:opacity-0"
+                />
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-x-0 -bottom-px h-px origin-left scale-x-0 bg-gradient-to-r from-white/80 to-white/45 transition-transform duration-300 ease-out group-hover:scale-x-100 group-focus-visible:scale-x-100"
+                />
+              </a>
             </span>
           </div>
         </div>
